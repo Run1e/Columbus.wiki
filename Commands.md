@@ -4,13 +4,22 @@ The commands can be accessed by typing "/" into the main window.
 
 ###Commandlist
 
-manager - open the item manager
-settings - open the settings menu
-docs - search through the AHK documentation
-g/w - google/wolfram search
-move - drag and resize the window
-update - check for updates
-specs - systeminfo (beta)
+manager - see [Manager](https://github.com/Run1e/Columbus/wiki/Manager)
+
+settings - see [Settings](https://github.com/Run1e/Columbus/wiki/Settings)
+
+docs - This command will only appear if you have AHK installed. It allows you to fuzzy-search through the ahk documentation.
+
+g/w - Search Google of Wolfram Alpha.
+
+move - Resize and move the main window to your desired position.
+
+update - Check if there's an update avaliable.
+
+specs - [WARNING: BUGGY!] Collects from information about your computer and displays them in a MsgBox.
+
 about - about Columbus
-reset - reset everything
-exit - exit the program
+
+reset - Reset everything. Useful is you managed to mess up your program list.
+
+exit - Terminate the script.
