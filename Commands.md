@@ -4,42 +4,42 @@ The commands can be accessed by typing "/" into the main window.
 
 ##Commandlist
 
-###manager
+####manager
 
 See [Manager](https://github.com/Run1e/Columbus/wiki/Manager)
 
-###Settings
+####Settings
 
 See [Settings](https://github.com/Run1e/Columbus/wiki/Settings)
 
-###docs
+####docs
 
 This command will only appear if you have AHK installed. It allows you to fuzzy-search through the ahk documentation.
 
-###g/w
+####g/w
 
 Search Google of Wolfram Alpha.
 
-###move
+####move
 
 Resize and move the main window to your desired position.
 
-###update
+####update
 
 Check if there's an update avaliable.
 
-###specs
+####specs
 
 [WARNING: BUGGY!] Collects from information about your computer and displays them in a MsgBox.
 
-###about
+####about
 
 About Columbus.
 
-###reset
+####reset
 
 Reset everything. Useful is you managed to mess up something.
 
-###exit
+####exit
 
 Terminate the script.
