@@ -1,6 +1,6 @@
 The settings GUI allows you to change the most used and common settings.
 
-The settings can be opening by selecting "Settings" in the TrayMenu or typing "/settings" in the main window.
+The window can be opened by selecting "Settings" in the Traymenu or typing "/settings" in the main window.
 
 ![](http://runie.me/?i=i7mHt)
 
