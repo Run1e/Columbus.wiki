@@ -8,7 +8,7 @@ Writes a new _value_ to _key_ in the Settings file. Useful for changing settings
 
 ####run _class.function()_
 
-Allows you to run _any_ function or method in the Columbus code. 
+Allows you to run _any_ function or method in the Columbus code. If the function returns anything it will be shown in a Tray.Tip()
 
 ####listvars
 
