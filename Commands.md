@@ -8,7 +8,7 @@ The commands can be accessed by typing "/" into the main window.
 
 See [Manager](https://github.com/Run1e/Columbus/wiki/Manager)
 
-####Settings
+####settings
 
 See [Settings](https://github.com/Run1e/Columbus/wiki/Settings)
 
