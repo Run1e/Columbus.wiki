@@ -1,5 +1,3 @@
-#The Manager
-
 The manager might be the most important component of Columbus. 
 
 It allows you to:
