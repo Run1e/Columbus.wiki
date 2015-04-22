@@ -1,6 +1,11 @@
 #The Manager
 
-The manager is maybe the most important component of Columbus. It allows you to select what programs you want to be shown, whitelist certain programs and see how many times you've launched a program.
+The manager might be the most important component of Columbus. 
+
+It allows you to:
+* Select what programs you want to be shown
+* Whitelist certain programs
+* See how many times you've launched a program.
 
 Here is a picture of the manager, as of v0.59
 
@@ -17,3 +22,5 @@ Here is a picture of the manager, as of v0.59
 * The text in the lower left shows what action was done most recently.
 
 * Lastly, the save button to save your changes.
+
+As with all Columbus windows, it can be closed by pressing Escape.
