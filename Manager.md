@@ -9,6 +9,8 @@ The list on the left shows the "visible" list, the list you will see in the main
 
 The checkbox next to each program allows you to add a program to the whitelist. This will make sure Columbus' verification system won't remove it without your permission.
 
+The number shows you how often a certain program has been launched.
+
 The edit field will allow you to search for a specific program in both the lists. This might be useful if you have a big list.
 
 Lastly, the save button to save your changes.
