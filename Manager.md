@@ -3,6 +3,7 @@
 The manager is maybe the most important component of Columbus. It allows you to select what programs you want to be shown, whitelist certain programs and see how many times you've launched a program.
 
 Here is a picture of the manager, as of v0.59
+
 ![](http://runie.me/?i=dauHn)
 
 * The list on the left shows the "visible" list, the list you will see in the main window. The left list shows the programs that have been disabled/hidden from view, and will not be visible in the main window.
