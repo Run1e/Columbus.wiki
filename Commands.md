@@ -14,7 +14,7 @@ See [Settings](https://github.com/Run1e/Columbus/wiki/Settings)
 
 ####docs
 
-This command will only appear if you have AHK installed. It allows you to fuzzy-search through the ahk documentation.
+This command will only appear if you have AHK installed. It allows you to fuzzy-search through the ahk documentation within the Columbus gui.
 
 ####g/w
 
