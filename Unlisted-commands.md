@@ -2,7 +2,7 @@ Commands that are not listed in the "official" commandlist because they are eith
 
 ##Commands
 
-####set <key> <value>
+####set <<key> <value>
 
 Writes a new _value_ to _key_ in the Settings file. Useful for changing settings that aren't in the settings menu.
 
